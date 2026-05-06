@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>SMR - Resultado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <section class="card">
+            <h1>Relatório Final - SMR</h1>
+            <p><strong>Motorista:</strong> {{ nome }}</p>
+            <p><strong>Distância Total:</strong> {{ distancia }} km</p>
+            <p><strong>Desempenho:</strong> {{ classe }}</p>
+            
+            <div class="resultado-box">
+                {% if premio %}
+                    <h2 style="color: #27ae60;">🏆 PRÊMIO DE CONSISTÊNCIA ATINGIDO!</h2>
+                {% else %}
+                    <h2 style="color: #e74c3c;">Metas não atingidas.</h2>
+                {% endif %}
+            </div>
+            
+            <div class="button-container">
+        <a href="/" class="btn-enviar">Voltar ao Início</a>
+    </div>      
+        </section>
+    </div>
+</body>
+</html>

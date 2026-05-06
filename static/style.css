@@ -1,0 +1,128 @@
+:root {
+    --primary: #2c3e50;
+    --secondary: #34495e;
+    --accent: #27ae60;
+    --error: #e74c3c;
+    --bg: #f4f7f6;
+    --text: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 4px solid var(--accent);
+    padding-bottom: 10px;
+}
+
+h1 { color: var(--primary); margin: 0; }
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.2rem;
+    color: var(--secondary);
+    border-left: 5px solid var(--accent);
+    padding-left: 10px;
+    margin-top: 0;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que o padding não quebre a largura */
+}
+
+textarea { height: 80px; resize: vertical; }
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.btn-enviar {
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    width: 100%;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #219150;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+.info { font-size: 0.9rem; color: #666; }
+
+/* Container para auxiliar a centralização */
+.button-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Ajuste no botão para não ocupar a largura toda se não quiser */
+.btn-enviar {
+    display: inline-block;
+    width: auto; /* Altera de 100% para auto */
+    min-width: 200px; /* Garante um tamanho confortável */
+    text-align: center;
+    text-decoration: none;
+    padding: 12px 24px;
+    background-color: var(--accent);
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.btn-enviar:hover {
+    transform: scale(1.05); /* Efeito de leve zoom ao passar o mouse */
+    background-color: #219150;
+}
