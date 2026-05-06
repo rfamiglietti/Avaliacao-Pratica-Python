@@ -1,0 +1,38 @@
+[
+    {
+        "motorista": "Rômulo - Eficiente",
+        "limite_diario": 500,
+        "jornada_prevista": 8,
+        "tempo_total": 5,
+        "paradas": 2,
+        "trechos": [100, 150, 200],
+        "combustivel_inicial": 90
+    },
+    {
+        "motorista": "Carlos - Risco Multa",
+        "limite_diario": 300,
+        "jornada_prevista": 4,
+        "tempo_total": 2,
+        "paradas": 1,
+        "trechos": [150, 150],
+        "combustivel_inicial": 80
+    },
+    {
+        "motorista": "Ana - Alerta Segurança",
+        "limite_diario": 200,
+        "jornada_prevista": 10,
+        "tempo_total": 8,
+        "paradas": 7,
+        "trechos": [20, 30, 15],
+        "combustivel_inicial": 50
+    },
+    {
+        "motorista": "Marcos - Lento",
+        "limite_diario": 100,
+        "jornada_prevista": 2,
+        "tempo_total": 1.5,
+        "paradas": 0,
+        "trechos": [30, 30, 35],
+        "combustivel_inicial": 100
+    }
+]
